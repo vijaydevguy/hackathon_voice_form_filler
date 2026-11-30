@@ -1,0 +1,79 @@
+{
+  "app": {
+    "subtitle": "Voice-First Civic Form Assistant • Online & Offline"
+  },
+  "welcome": {
+    "badge": "Public Infrastructure & Civic Services",
+    "title": "Fill Government & Post Office Forms Just by Speaking",
+    "subtitle": "No reading or typing needed. Speak in your own language — get both an Online Portal Submission and a Printable Offline PDF + Guide.",
+    "chooseLanguage": "Choose Your Language to Start"
+  },
+  "voice": {
+    "greeting": "Namaste! I am VaaniForm. I will help you fill your Post Office Savings Account form just by speaking.",
+    "tapMic": "Tap Mic to Speak",
+    "listening": "Listening... Please speak",
+    "confirmPrompt": "You said {{value}}. Is that correct? Say Yes or No.",
+    "yesLabel": "Yes, Correct",
+    "noLabel": "No, Speak Again",
+    "speakAgainHint": "No problem, please say it again.",
+    "orTypeHint": "Or type/edit here if mic is unavailable",
+    "hearAgain": "Hear Question Again",
+    "speaking": "Speaking...",
+    "back": "← Back",
+    "stepCounter": "Step {{current}} / {{total}}",
+    "heardLabel": "Heard / Captured:",
+    "exampleLabel": "Example:",
+    "nextBtn": "Next →",
+    "livePreview": "Live Form Preview",
+    "skipToOutput": "Skip to Output →",
+    "editByVoice": "← Edit by Voice",
+    "completionSpeech": "Great! Your entire form is filled. Now you can submit online or download the printable PDF for offline submission."
+  },
+  "fields": {
+    "fullName": { "label": "Full Name", "question": "What is your full name? Please speak clearly." },
+    "guardianName": { "label": "Father / Spouse Name", "question": "What is your father or spouse name?" },
+    "dob": { "label": "Date of Birth", "question": "What is your date of birth?" },
+    "mobile": { "label": "Mobile Number", "question": "Please say your 10-digit mobile number." },
+    "address": { "label": "Full Address", "question": "Please say your village, street, and district name." },
+    "pincode": { "label": "PIN Code", "question": "What is your 6-digit area PIN code?" },
+    "aadhaar": { "label": "Aadhaar Number", "question": "Please say your 12-digit Aadhaar number." },
+    "nomineeName": { "label": "Nominee Name", "question": "Who is your nominee and what is their relation to you?" },
+    "initialDeposit": { "label": "Initial Deposit (₹)", "question": "How much money do you want to deposit to open the account? For example 500 rupees." }
+  },
+  "modes": {
+    "onlineTitle": "Online Application (Portal)",
+    "offlineTitle": "Offline Application (Print PDF + Guide)"
+  },
+  "online": {
+    "portalSubtitle": "e-Civic Portal Simulation",
+    "portalTitle": "India Post — Savings Account Opening (Online)",
+    "hearSummary": "Hear Summary",
+    "submitOnline": "Submit Online Application",
+    "helperText": "All fields were auto-filled from your voice. You can tap any box to make final corrections.",
+    "submittedTitle": "Online Application Submitted!",
+    "submittedDesc": "Your India Post Savings Account request has been registered on the e-Portal.",
+    "refId": "Reference ID:",
+    "applicant": "Applicant:",
+    "mobile": "Mobile:",
+    "deposit": "Initial Deposit:",
+    "editPortalBtn": "View / Edit Portal Form",
+    "submittedSpeech": "Congratulations! Your online application has been submitted successfully. Reference number is {{refId}}."
+  },
+  "offline": {
+    "guideTitle": "Offline Submission Guide (What to Carry & Where to Go)",
+    "guideDesc": "Show or print this filled form at any Post Office / Bank Mitra center.",
+    "listenSteps": "Listen to Steps",
+    "downloadPdf": "Download Filled Form PDF",
+    "generatingPdf": "Generating PDF...",
+    "printForm": "Print Form",
+    "step1Title": "2 Passport Photos",
+    "step1Desc": "Recent colour photos of applicant",
+    "step2Title": "Aadhaar Photocopy",
+    "step2Desc": "Carry original + 1 signed copy",
+    "step3Title": "₹{{amount}} Deposit",
+    "step3Desc": "Minimum opening cash deposit",
+    "step4Title": "Post Office Counter 1",
+    "step4Desc": "Mon–Sat, 10:00 AM – 2:00 PM",
+    "spokenSteps": "For offline submission, print this filled PDF form. Carry 2 passport photos, an Aadhaar photocopy, and {{amount}} rupees cash to your nearest Post Office Counter 1 between 10 AM and 2 PM."
+  }
+}
